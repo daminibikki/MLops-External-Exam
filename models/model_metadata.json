@@ -1,0 +1,15 @@
+{
+    "model_name": "LogisticRegression",
+    "feature_set": "Set_A_Original_8",
+    "features": [
+        "active_chargers",
+        "mean_charging_power",
+        "queued_vehicles",
+        "ambient_temperature",
+        "transformer_load",
+        "cooling_efficiency",
+        "solar_contribution",
+        "peak_tariff_period"
+    ],
+    "validation_macro_f1": 0.8248905565978737
+}

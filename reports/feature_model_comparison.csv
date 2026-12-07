@@ -1,0 +1,10 @@
+model,feature_set,macro_f1
+LogisticRegression,Set_A_Original_8,0.8248905565978737
+LogisticRegression,Set_C_All_12,0.8208302227469226
+LogisticRegression,Set_B_Original_Plus_2,0.8166539343009931
+RandomForest,Set_A_Original_8,0.8082134667500521
+GradientBoosting,Set_A_Original_8,0.7998749218261414
+RandomForest,Set_B_Original_Plus_2,0.7829565217391304
+RandomForest,Set_C_All_12,0.7789786450278883
+GradientBoosting,Set_C_All_12,0.7703509107674107
+GradientBoosting,Set_B_Original_Plus_2,0.7662608695652173
